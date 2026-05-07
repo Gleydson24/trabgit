@@ -6,3 +6,4 @@ Atividade Git
 ### Sistema de login criado
 ### Melhorias no login
 ### Finalização do login
+### Sistema de cadastro criado
