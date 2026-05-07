@@ -5,3 +5,4 @@ Atividade Git
 ### Funcionalidade 3 adicionada
 ### Sistema de login criado
 ### Melhorias no login
+### Finalização do login
