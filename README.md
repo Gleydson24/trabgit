@@ -8,3 +8,4 @@ Atividade Git
 ### Finalização do login
 ### Sistema de cadastro criado
 ### Melhorias no cadastro
+### Finalização do cadastro
